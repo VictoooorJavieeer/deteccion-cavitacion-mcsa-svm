@@ -23,6 +23,7 @@ Los archivos con nombres como `entrenar_svm_v3.py` también contienen funciones 
 - [Clasificación SVM en vivo](Codigo/scripts/svm_en_vivo.py).
 - [Generación del historial de Excel](Codigo/scripts/excel_automatico.py).
 - [Modelo final y evaluación](Codigo/Validacion_10_pruebas/).
+- [Mediciones originales de las pruebas (descarga en Releases)](https://github.com/VictoooorJavieeer/deteccion-cavitacion-mcsa-svm/releases/tag/datos-experimentales-v1.0).
 - [Reproducir el entrenamiento V4](Codigo/REPRODUCIR_ENTRENAMIENTO.md).
 - [Proyecto de PCB en Proteus](Proteus/DETECCION_CAVITACION_MCSA_SVM.pdsprj).
 - [Archivos CADCAM de la PCB](Proteus/DETECCION_CAVITACION_MCSA_SVM%20-%20CADCAM/).
@@ -56,6 +57,12 @@ GitHub/
 ```
 
 `Codigo/Registros_Protoboard/` es la carpeta de trabajo que utilizan los programas. Se crea al preparar datos o comenzar nuevas capturas y se excluye de Git para evitar duplicar los registros publicados. No confundirla con la carpeta que conserva las mediciones originales.
+
+## Mediciones originales de las pruebas
+
+Los 559 archivos originales (442 CSV y 117 JSON) se distribuyen en un ZIP desde [GitHub Releases](https://github.com/VictoooorJavieeer/deteccion-cavitacion-mcsa-svm/releases/tag/datos-experimentales-v1.0), debido a su tamaño. La entrega incluye un inventario SHA-256 para comprobar su integridad. Los modelos y sus evaluaciones permanecen en `Codigo/Validacion_10_pruebas/`.
+
+Descargar `Mediciones_originales_Cavitacion.zip` y extraerlo dentro de `Codigo`, de modo que los registros queden en `Codigo/Datos y mediciones de prueba/`. Después, utilizar `preparar_datos.py` según las instrucciones de este README. Si el repositorio es privado, la descarga requiere una cuenta con acceso autorizado.
 
 ## Banco y arquitectura
 
@@ -224,4 +231,3 @@ El [manual de replicación](Manual_replicacion.docx) utiliza las rutas actuales 
 Víctor Godoy tuvo responsabilidad principal en PCB, soldadura y diagramas electrónicos. Francisca Lagos tuvo responsabilidad principal en el código y la impresión 3D. Ambos participaron en todas las etapas, las pruebas y la elaboración de los informes.
 
 La carpeta no incorpora una licencia de código abierto elegida por los autores. La eventual licencia y la visibilidad del repositorio deben definirse antes de anunciar permisos de reutilización. Los programas comerciales y las bibliotecas conservan sus propias licencias.
-
