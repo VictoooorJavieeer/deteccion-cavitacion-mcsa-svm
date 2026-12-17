@@ -1,0 +1,355 @@
+{
+  "adc_continuo_20261126_173758_086066": {
+    "archivo": "adc_continuo_20261126_173758_086066",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "duracion_s": 76.564496,
+    "calibracion_inicio_s": 28.495739,
+    "calibracion_fin_s": 33.495739,
+    "muestras_faltantes": 0,
+    "bloques_perdidos": 0,
+    "segundos_rechazados": 3,
+    "tn": 19,
+    "fp": 0,
+    "fn": 0,
+    "tp": 0,
+    "exactitud": 1.0,
+    "sensibilidad": null,
+    "especificidad": 1.0,
+    "segundos": [
+      {
+        "inicio_s": 34,
+        "fin_s": 35,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387499999999946
+      },
+      {
+        "inicio_s": 35,
+        "fin_s": 36,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387459999999905
+      },
+      {
+        "inicio_s": 36,
+        "fin_s": 37,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.766498999999996
+      },
+      {
+        "inicio_s": 37,
+        "fin_s": 38,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8942499999999924
+      },
+      {
+        "inicio_s": 38,
+        "fin_s": 39,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8942499999999924
+      },
+      {
+        "inicio_s": 59,
+        "fin_s": 60,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.894250999999997
+      },
+      {
+        "inicio_s": 60,
+        "fin_s": 61,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.42857142857142855,
+        "subventanas": 7,
+        "cobertura_s": 0.8942509999999899
+      },
+      {
+        "inicio_s": 61,
+        "fin_s": 62,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.2,
+        "subventanas": 5,
+        "cobertura_s": 0.6387539999999987
+      },
+      {
+        "inicio_s": 62,
+        "fin_s": 63,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8942529999999991
+      },
+      {
+        "inicio_s": 63,
+        "fin_s": 64,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7664999999999935
+      },
+      {
+        "inicio_s": 64,
+        "fin_s": 65,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.2,
+        "subventanas": 5,
+        "cobertura_s": 0.638748000000021
+      },
+      {
+        "inicio_s": 65,
+        "fin_s": 66,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.16666666666666666,
+        "subventanas": 6,
+        "cobertura_s": 0.7665010000000336
+      },
+      {
+        "inicio_s": 66,
+        "fin_s": 67,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.16666666666666666,
+        "subventanas": 6,
+        "cobertura_s": 0.7665000000000362
+      },
+      {
+        "inicio_s": 67,
+        "fin_s": 68,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.14285714285714285,
+        "subventanas": 7,
+        "cobertura_s": 0.8942520000000371
+      },
+      {
+        "inicio_s": 68,
+        "fin_s": 69,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387510000000276
+      },
+      {
+        "inicio_s": 69,
+        "fin_s": 70,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.2,
+        "subventanas": 5,
+        "cobertura_s": 0.6387500000000017
+      },
+      {
+        "inicio_s": 70,
+        "fin_s": 71,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.42857142857142855,
+        "subventanas": 7,
+        "cobertura_s": 0.8942509999999544
+      },
+      {
+        "inicio_s": 71,
+        "fin_s": 72,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387489999999758
+      },
+      {
+        "inicio_s": 72,
+        "fin_s": 73,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387489999999616
+      }
+    ]
+  },
+  "adc_continuo_20261126_174210_801620": {
+    "archivo": "adc_continuo_20261126_174210_801620",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "duracion_s": 88.786008,
+    "calibracion_inicio_s": 24.71975,
+    "calibracion_fin_s": 29.71975,
+    "muestras_faltantes": 0,
+    "bloques_perdidos": 0,
+    "segundos_rechazados": 4,
+    "tn": 14,
+    "fp": 0,
+    "fn": 0,
+    "tp": 2,
+    "exactitud": 1.0,
+    "sensibilidad": 1.0,
+    "especificidad": 1.0,
+    "segundos": [
+      {
+        "inicio_s": 30,
+        "fin_s": 31,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.14285714285714285,
+        "subventanas": 7,
+        "cobertura_s": 0.8943130000000004
+      },
+      {
+        "inicio_s": 31,
+        "fin_s": 32,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6387910000000012
+      },
+      {
+        "inicio_s": 32,
+        "fin_s": 33,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665540000000064
+      },
+      {
+        "inicio_s": 33,
+        "fin_s": 34,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665500000000094
+      },
+      {
+        "inicio_s": 34,
+        "fin_s": 35,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665470000000028
+      },
+      {
+        "inicio_s": 53,
+        "fin_s": 54,
+        "clase": 1,
+        "prediccion": 1,
+        "fraccion_positivos": 1.0,
+        "subventanas": 4,
+        "cobertura_s": 0.5110310000000027
+      },
+      {
+        "inicio_s": 54,
+        "fin_s": 55,
+        "clase": 1,
+        "prediccion": 1,
+        "fraccion_positivos": 1.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8943060000000003
+      },
+      {
+        "inicio_s": 76,
+        "fin_s": 77,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 5,
+        "cobertura_s": 0.6388000000000034
+      },
+      {
+        "inicio_s": 77,
+        "fin_s": 78,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665539999999993
+      },
+      {
+        "inicio_s": 78,
+        "fin_s": 79,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.894315000000006
+      },
+      {
+        "inicio_s": 79,
+        "fin_s": 80,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8943080000000094
+      },
+      {
+        "inicio_s": 81,
+        "fin_s": 82,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 4,
+        "cobertura_s": 0.5110320000000002
+      },
+      {
+        "inicio_s": 82,
+        "fin_s": 83,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665520000000043
+      },
+      {
+        "inicio_s": 83,
+        "fin_s": 84,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 6,
+        "cobertura_s": 0.7665539999999993
+      },
+      {
+        "inicio_s": 84,
+        "fin_s": 85,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 7,
+        "cobertura_s": 0.8943060000000003
+      },
+      {
+        "inicio_s": 85,
+        "fin_s": 86,
+        "clase": 0,
+        "prediccion": 0,
+        "fraccion_positivos": 0.0,
+        "subventanas": 4,
+        "cobertura_s": 0.5110320000000002
+      }
+    ]
+  }
+}

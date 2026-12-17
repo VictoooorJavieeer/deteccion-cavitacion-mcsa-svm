@@ -1,0 +1,39 @@
+{
+  "fecha_verificacion": "2026-12-17",
+  "procedencia": "ensayo_vfd/Validacion_10_pruebas, copia local de los archivos del proyecto",
+  "seleccion_historica": {
+    "archivo": "pruebas_svm_v3_fijo.json",
+    "metodo": "Selección de entradas del registro completo cuyos nombres figuran en capturas_fuente de la evaluación V4 original. No se modificaron las ventanas ni sus características.",
+    "capturas_incluidas": [
+      "adc_continuo_20261126_171346_786496",
+      "adc_continuo_20261126_172055_577006"
+    ],
+    "registro_completo_sin_modificar": "pruebas_svm_v3_fijo_completo_archivado.json",
+    "capturas_posteriores_excluidas": [
+      "adc_continuo_20261126_173758_086066",
+      "adc_continuo_20261126_174210_801620"
+    ]
+  },
+  "archivos_sha256": {
+    "svm_v3_offline.joblib": "7224188fe715d40be230a485dd8012ccb1200c160cf21f8400a4f0a479eed995",
+    "evaluacion_svm_v3.json": "10a59eadfbeed1a42661745bfb7f6026c8a6a80e508899a8be8412c048f908c8",
+    "pruebas_svm_v3_fijo.json": "facaaea15563a13224ead6a5819086ba21f93bc9267878b3a150fc9a15becf2b",
+    "pruebas_svm_v3_fijo_completo_archivado.json": "3456941f3ec816112a2a79efb33864e28c30702a1569ee762087212696ffe886",
+    "intervalos_confirmados.json": "f8a6f09e0925375db1ff9ef68f0e2393c8f02f7b4af2a55d2857da444b6ce35c"
+  },
+  "verificacion": {
+    "modelo_V4_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "coincide_modelo_original": true,
+    "evaluacion_json_identica": true,
+    "resumen_desarrollo": {
+      "tn": 52,
+      "fp": 4,
+      "fn": 1,
+      "tp": 27,
+      "exactitud": 0.9404761904761905,
+      "sensibilidad": 0.9642857142857143,
+      "especificidad": 0.9285714285714286
+    }
+  },
+  "alcance": "Reentrenamiento V4 desde características V3 archivadas; no representa una repetición del experimento físico ni la reconstrucción íntegra de V1, V2 y V3 desde señal cruda."
+}

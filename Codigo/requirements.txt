@@ -1,0 +1,11 @@
+# Entorno documentado para la versión final. Python 3.12 de 64 bits.
+# Este archivo completa la lista histórica de scripts/requirements.txt.
+numpy==2.1.3
+scipy==1.17.1
+PySide6-Essentials==6.11.2
+pyqtgraph==0.14.0
+pyserial==3.5
+scikit-learn==1.8.0
+joblib==1.5.3
+openpyxl==3.1.5
+matplotlib==3.9.3

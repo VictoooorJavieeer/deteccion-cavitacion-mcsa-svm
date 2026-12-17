@@ -1,0 +1,94 @@
+{
+  "origen": "Intervalos comunicados por el usuario; cronómetro manual iniciado al pulsar Iniciar tiempo real. Confirmación de cavitación reportada por el equipo. No inferidos del aviso.",
+  "ensayos": {
+    "adc_continuo_20261124_165622_738610": {
+      "frecuencia_vfd_hz": 60,
+      "cavitacion_inicio_cronometro_s": 44,
+      "normalidad_retorno_cronometro_s": 55,
+      "duracion_cronometro_s": 58.57,
+      "duracion_csv_s": 63.066844,
+      "diferencia_duracion_s": 4.496844000000003,
+      "alineacion": "provisional; mismo inicio reportado, desfase y fin no comprobados",
+      "margen_bordes_entrenamiento_s": null,
+      "normalidad_antes_del_evento": "sin intervalo de inicio confirmado",
+      "estado": "etiquetas externas registradas; no entrenado"
+    },
+    "adc_continuo_20261124_170244_297021": {
+      "frecuencia_vfd_hz": 60,
+      "cavitacion_inicio_cronometro_s": 38,
+      "normalidad_retorno_cronometro_s": 50,
+      "duracion_cronometro_s": 60.27,
+      "duracion_csv_s": 61.705716,
+      "diferencia_duracion_s": 1.4357159999999993,
+      "alineacion": "provisional; mismo inicio reportado, desfase y fin no comprobados",
+      "margen_bordes_entrenamiento_s": null,
+      "normalidad_antes_del_evento": "sin intervalo de inicio confirmado",
+      "estado": "etiquetas externas registradas; no entrenado"
+    },
+    "adc_continuo_20261124_170847_323288": {
+      "frecuencia_vfd_hz": 60,
+      "evento_inicial_cronometro_s": 8.78,
+      "evento_inicial_significado": "Inicio del movimiento de válvula",
+      "movimiento_valvula_cronometro_s": 8.78,
+      "normalidad_retorno_cronometro_s": 35.41,
+      "cavitacion_inicio_cronometro_s": 21.57,
+      "duracion_cronometro_s": 48.32,
+      "duracion_csv_s": 47.447589,
+      "muestras_faltantes": 11302,
+      "alineacion": "provisional; duración distinta al cronómetro",
+      "estado": "Intervalo de cavitación confirmado por el usuario según profesor; alineación temporal provisional",
+      "duracion_cavitacion_cronometro_s": 13.84,
+      "transicion_previa_cronometro_s": [
+        8.78,
+        21.57
+      ]
+    },
+    "adc_continuo_20261124_171715_425558": {
+      "frecuencia_vfd_hz": 60,
+      "movimiento_valvula_cronometro_s": 19.0,
+      "cavitacion_inicio_cronometro_s": 26.78,
+      "normalidad_retorno_cronometro_s": 33.45,
+      "duracion_cavitacion_cronometro_s": 6.67,
+      "duracion_cronometro_s": 46.6,
+      "duracion_csv_s": 47.835388,
+      "muestras_faltantes": 513,
+      "alineacion": "Provisional: marcas manuales aproximadas; incertidumbre no cuantificada; duración difiere 1,24 s",
+      "transicion_previa_cronometro_s": [
+        19.0,
+        26.78
+      ],
+      "estado": "Intervalos externos reportados por usuario; candidato para evaluación independiente si no se usa para ajustar el modelo"
+    },
+    "adc_continuo_20261124_172743_995289": {
+      "frecuencia_vfd_hz": 60,
+      "movimiento_valvula_cronometro_s": 26.74,
+      "cavitacion_inicio_cronometro_s": 33.0,
+      "normalidad_retorno_cronometro_s": 50.04,
+      "duracion_cronometro_s": 56.63,
+      "duracion_csv_s": 59.122471,
+      "alineacion": "Provisional: marcas manuales; desfase no cuantificado",
+      "estado": "Evaluación nueva sin reentrenar"
+    },
+    "adc_continuo_20261124_173302_420576": {
+      "frecuencia_vfd_hz": 60,
+      "movimiento_valvula_cronometro_s": 31.83,
+      "cavitacion_inicio_cronometro_s": null,
+      "normalidad_retorno_cronometro_s": null,
+      "duracion_cronometro_s": 73.26,
+      "duracion_csv_s": 73.369975,
+      "alineacion": "Provisional: marcas manuales; desfase no cuantificado",
+      "estado": "Evaluación nueva sin reentrenar",
+      "condicion_reportada": "Sin cavitación durante toda la prueba, confirmado por usuario",
+      "marcas_presion": [
+        {
+          "tiempo_s": 45.12,
+          "presion_psi": 15
+        },
+        {
+          "tiempo_s": 57.67,
+          "presion_psi": 20
+        }
+      ]
+    }
+  }
+}

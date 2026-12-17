@@ -1,0 +1,1579 @@
+{
+  "adc_continuo_20261126_175851_642853": {
+    "archivo": "adc_continuo_20261126_175851_642853",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "muestras": 324206,
+    "bloques_perdidos": 0,
+    "sin_huecos": true,
+    "tramos": [
+      [
+        26.239704,
+        42.239712,
+        0
+      ],
+      [
+        54.143712,
+        62.335712,
+        1
+      ],
+      [
+        73.791712,
+        79.359712,
+        0
+      ]
+    ],
+    "resultados_por_margen": {
+      "0": {
+        "tn": 13,
+        "fp": 0,
+        "fn": 0,
+        "tp": 7,
+        "insuficientes": 0,
+        "sin_etiqueta": 27
+      },
+      "2": {
+        "tn": 7,
+        "fp": 0,
+        "fn": 0,
+        "tp": 3,
+        "insuficientes": 0,
+        "sin_etiqueta": 37
+      }
+    },
+    "predicciones_observadas": [
+      {
+        "inicio_s": 34.0,
+        "fin_s": 35.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 35.0,
+        "fin_s": 36.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 36.0,
+        "fin_s": 37.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 37.0,
+        "fin_s": 38.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 38.0,
+        "fin_s": 39.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 39.0,
+        "fin_s": 40.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 40.0,
+        "fin_s": 41.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 41.0,
+        "fin_s": 42.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 42.0,
+        "fin_s": 43.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 43.0,
+        "fin_s": 44.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 44.0,
+        "fin_s": 45.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 45.0,
+        "fin_s": 46.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 46.0,
+        "fin_s": 47.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 47.0,
+        "fin_s": 48.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 48.0,
+        "fin_s": 49.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 49.0,
+        "fin_s": 50.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 50.0,
+        "fin_s": 51.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 51.0,
+        "fin_s": 52.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 52.0,
+        "fin_s": 53.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 53.0,
+        "fin_s": 54.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 54.0,
+        "fin_s": 55.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 55.0,
+        "fin_s": 56.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 56.0,
+        "fin_s": 57.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 57.0,
+        "fin_s": 58.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 58.0,
+        "fin_s": 59.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 59.0,
+        "fin_s": 60.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 60.0,
+        "fin_s": 61.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 61.0,
+        "fin_s": 62.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 62.0,
+        "fin_s": 63.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 63.0,
+        "fin_s": 64.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 64.0,
+        "fin_s": 65.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 65.0,
+        "fin_s": 66.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 66.0,
+        "fin_s": 67.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 67.0,
+        "fin_s": 68.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 68.0,
+        "fin_s": 69.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 69.0,
+        "fin_s": 70.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 70.0,
+        "fin_s": 71.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 71.0,
+        "fin_s": 72.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 72.0,
+        "fin_s": 73.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 73.0,
+        "fin_s": 74.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 74.0,
+        "fin_s": 75.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 75.0,
+        "fin_s": 76.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 76.0,
+        "fin_s": 77.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 77.0,
+        "fin_s": 78.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 78.0,
+        "fin_s": 79.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 79.0,
+        "fin_s": 80.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 80.0,
+        "fin_s": 81.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      }
+    ]
+  },
+  "adc_continuo_20261130_104118_759547": {
+    "archivo": "adc_continuo_20261130_104118_759547",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "muestras": 378988,
+    "bloques_perdidos": 22,
+    "evaluacion_disponible": false,
+    "motivo_no_evaluable": "Sin predicciones: referencia normal cancelada por tramo menor de 9 s",
+    "sin_huecos": false,
+    "tramos": [
+      [
+        59.071996,
+        61.823996,
+        0
+      ],
+      [
+        82.431996,
+        83.711996,
+        1
+      ],
+      [
+        93.183996,
+        95.103996,
+        0
+      ]
+    ],
+    "resultados_por_margen": {
+      "0": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "insuficientes": 0,
+        "sin_etiqueta": 0
+      },
+      "2": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "insuficientes": 0,
+        "sin_etiqueta": 0
+      }
+    },
+    "predicciones_observadas": []
+  },
+  "adc_continuo_20261130_104849_806208": {
+    "archivo": "adc_continuo_20261130_104849_806208",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "muestras": 325754,
+    "bloques_perdidos": 0,
+    "evaluacion_disponible": true,
+    "motivo_no_evaluable": null,
+    "sin_huecos": false,
+    "tramos": [
+      [
+        20.864494,
+        31.552498,
+        0
+      ],
+      [
+        41.472753,
+        44.480752,
+        1
+      ],
+      [
+        57.792752,
+        80.064752,
+        0
+      ]
+    ],
+    "resultados_por_margen": {
+      "0": {
+        "tn": 24,
+        "fp": 0,
+        "fn": 0,
+        "tp": 2,
+        "insuficientes": 1,
+        "sin_etiqueta": 26
+      },
+      "2": {
+        "tn": 18,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "insuficientes": 1,
+        "sin_etiqueta": 34
+      }
+    },
+    "predicciones_observadas": [
+      {
+        "inicio_s": 28.0,
+        "fin_s": 29.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 29.0,
+        "fin_s": 30.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 30.0,
+        "fin_s": 31.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 31.0,
+        "fin_s": 32.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 32.0,
+        "fin_s": 33.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 33.0,
+        "fin_s": 34.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 34.0,
+        "fin_s": 35.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 35.0,
+        "fin_s": 36.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 36.0,
+        "fin_s": 37.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 37.0,
+        "fin_s": 38.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 38.0,
+        "fin_s": 39.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 39.0,
+        "fin_s": 40.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 40.0,
+        "fin_s": 41.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 41.0,
+        "fin_s": 42.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 42.0,
+        "fin_s": 43.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 43.0,
+        "fin_s": 44.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 44.0,
+        "fin_s": 45.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 45.0,
+        "fin_s": 46.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 46.0,
+        "fin_s": 47.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 47.0,
+        "fin_s": 48.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 48.0,
+        "fin_s": 49.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 49.0,
+        "fin_s": 50.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 50.0,
+        "fin_s": 51.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 51.0,
+        "fin_s": 52.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 52.0,
+        "fin_s": 53.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 53.0,
+        "fin_s": 54.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 54.0,
+        "fin_s": 55.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 55.0,
+        "fin_s": 56.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 56.0,
+        "fin_s": 57.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 57.0,
+        "fin_s": 58.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 58.0,
+        "fin_s": 59.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 59.0,
+        "fin_s": 60.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 60.0,
+        "fin_s": 61.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 61.0,
+        "fin_s": 62.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 62.0,
+        "fin_s": 63.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 63.0,
+        "fin_s": 64.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 64.0,
+        "fin_s": 65.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 65.0,
+        "fin_s": 66.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 66.0,
+        "fin_s": 67.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 67.0,
+        "fin_s": 68.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 68.0,
+        "fin_s": 69.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 69.0,
+        "fin_s": 70.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 70.0,
+        "fin_s": 71.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 71.0,
+        "fin_s": 72.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 72.0,
+        "fin_s": 73.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 73.0,
+        "fin_s": 74.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 74.0,
+        "fin_s": 75.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 75.0,
+        "fin_s": 76.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 76.0,
+        "fin_s": 77.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 77.0,
+        "fin_s": 78.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 78.0,
+        "fin_s": 79.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 79.0,
+        "fin_s": 80.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 80.0,
+        "fin_s": 81.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      }
+    ]
+  },
+  "adc_continuo_20261130_105500_677849": {
+    "archivo": "adc_continuo_20261130_105500_677849",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "muestras": 359496,
+    "bloques_perdidos": 3,
+    "evaluacion_disponible": true,
+    "motivo_no_evaluable": null,
+    "sin_huecos": false,
+    "tramos": [
+      [
+        31.807748,
+        34.623748,
+        0
+      ],
+      [
+        48.448,
+        60.8,
+        0
+      ],
+      [
+        77.632,
+        87.808,
+        0
+      ]
+    ],
+    "resultados_por_margen": {
+      "0": {
+        "tn": 12,
+        "fp": 1,
+        "fn": 0,
+        "tp": 0,
+        "insuficientes": 0,
+        "sin_etiqueta": 21
+      },
+      "2": {
+        "tn": 7,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "insuficientes": 0,
+        "sin_etiqueta": 27
+      }
+    },
+    "predicciones_observadas": [
+      {
+        "inicio_s": 56.0,
+        "fin_s": 57.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 57.0,
+        "fin_s": 58.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 58.0,
+        "fin_s": 59.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 59.0,
+        "fin_s": 60.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 60.0,
+        "fin_s": 61.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 61.0,
+        "fin_s": 62.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 62.0,
+        "fin_s": 63.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 63.0,
+        "fin_s": 64.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 64.0,
+        "fin_s": 65.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 65.0,
+        "fin_s": 66.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 66.0,
+        "fin_s": 67.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 67.0,
+        "fin_s": 68.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 68.0,
+        "fin_s": 69.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 69.0,
+        "fin_s": 70.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 70.0,
+        "fin_s": 71.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 71.0,
+        "fin_s": 72.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 72.0,
+        "fin_s": 73.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 73.0,
+        "fin_s": 74.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 74.0,
+        "fin_s": 75.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 75.0,
+        "fin_s": 76.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 76.0,
+        "fin_s": 77.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 77.0,
+        "fin_s": 78.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 78.0,
+        "fin_s": 79.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 79.0,
+        "fin_s": 80.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 80.0,
+        "fin_s": 81.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 81.0,
+        "fin_s": 82.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 82.0,
+        "fin_s": 83.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 83.0,
+        "fin_s": 84.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 84.0,
+        "fin_s": 85.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 85.0,
+        "fin_s": 86.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 86.0,
+        "fin_s": 87.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 87.0,
+        "fin_s": 88.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 88.0,
+        "fin_s": 89.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 89.0,
+        "fin_s": 90.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      }
+    ]
+  },
+  "adc_continuo_20261130_111308_163598": {
+    "archivo": "adc_continuo_20261130_111308_163598",
+    "modelo_sha256": "b6319d4b277a3d4b1edf5c47b1dde70f687d1fc6764884e10fb625183e43d918",
+    "muestras": 539241,
+    "bloques_perdidos": 2,
+    "evaluacion_disponible": true,
+    "motivo_no_evaluable": null,
+    "sin_huecos": false,
+    "tramos": [
+      [
+        35.711761,
+        68.991761,
+        0
+      ],
+      [
+        84.54376,
+        109.311761,
+        1
+      ],
+      [
+        119.551761,
+        133.695763,
+        0
+      ]
+    ],
+    "resultados_por_margen": {
+      "0": {
+        "tn": 36,
+        "fp": 0,
+        "fn": 2,
+        "tp": 18,
+        "insuficientes": 6,
+        "sin_etiqueta": 29
+      },
+      "2": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 2,
+        "tp": 15,
+        "insuficientes": 5,
+        "sin_etiqueta": 39
+      }
+    },
+    "predicciones_observadas": [
+      {
+        "inicio_s": 43.0,
+        "fin_s": 44.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 44.0,
+        "fin_s": 45.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 45.0,
+        "fin_s": 46.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 46.0,
+        "fin_s": 47.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 47.0,
+        "fin_s": 48.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 48.0,
+        "fin_s": 49.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 49.0,
+        "fin_s": 50.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 50.0,
+        "fin_s": 51.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 51.0,
+        "fin_s": 52.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 52.0,
+        "fin_s": 53.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 53.0,
+        "fin_s": 54.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 54.0,
+        "fin_s": 55.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 55.0,
+        "fin_s": 56.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 56.0,
+        "fin_s": 57.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 57.0,
+        "fin_s": 58.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 58.0,
+        "fin_s": 59.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 59.0,
+        "fin_s": 60.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 60.0,
+        "fin_s": 61.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 61.0,
+        "fin_s": 62.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 62.0,
+        "fin_s": 63.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 63.0,
+        "fin_s": 64.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 64.0,
+        "fin_s": 65.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 65.0,
+        "fin_s": 66.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 66.0,
+        "fin_s": 67.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 67.0,
+        "fin_s": 68.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 68.0,
+        "fin_s": 69.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 69.0,
+        "fin_s": 70.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 70.0,
+        "fin_s": 71.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 71.0,
+        "fin_s": 72.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 72.0,
+        "fin_s": 73.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 73.0,
+        "fin_s": 74.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 74.0,
+        "fin_s": 75.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 75.0,
+        "fin_s": 76.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 76.0,
+        "fin_s": 77.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 77.0,
+        "fin_s": 78.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 78.0,
+        "fin_s": 79.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 79.0,
+        "fin_s": 80.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 80.0,
+        "fin_s": 81.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 81.0,
+        "fin_s": 82.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 82.0,
+        "fin_s": 83.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 83.0,
+        "fin_s": 84.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 84.0,
+        "fin_s": 85.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 85.0,
+        "fin_s": 86.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 86.0,
+        "fin_s": 87.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 87.0,
+        "fin_s": 88.0,
+        "estado": "normal",
+        "resultado": "FN"
+      },
+      {
+        "inicio_s": 88.0,
+        "fin_s": 89.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 89.0,
+        "fin_s": 90.0,
+        "estado": "normal",
+        "resultado": "FN"
+      },
+      {
+        "inicio_s": 90.0,
+        "fin_s": 91.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 91.0,
+        "fin_s": 92.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 92.0,
+        "fin_s": 93.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 93.0,
+        "fin_s": 94.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 94.0,
+        "fin_s": 95.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 95.0,
+        "fin_s": 96.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 96.0,
+        "fin_s": 97.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 97.0,
+        "fin_s": 98.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 98.0,
+        "fin_s": 99.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 99.0,
+        "fin_s": 100.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 100.0,
+        "fin_s": 101.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 101.0,
+        "fin_s": 102.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 102.0,
+        "fin_s": 103.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 103.0,
+        "fin_s": 104.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 104.0,
+        "fin_s": 105.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 105.0,
+        "fin_s": 106.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 106.0,
+        "fin_s": 107.0,
+        "estado": "posible_cavitacion",
+        "resultado": "TP"
+      },
+      {
+        "inicio_s": 107.0,
+        "fin_s": 108.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 108.0,
+        "fin_s": 109.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 109.0,
+        "fin_s": 110.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 110.0,
+        "fin_s": 111.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 111.0,
+        "fin_s": 112.0,
+        "estado": "posible_cavitacion",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 112.0,
+        "fin_s": 113.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 113.0,
+        "fin_s": 114.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 114.0,
+        "fin_s": 115.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 115.0,
+        "fin_s": 116.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 116.0,
+        "fin_s": 117.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 117.0,
+        "fin_s": 118.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 118.0,
+        "fin_s": 119.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 119.0,
+        "fin_s": 120.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 120.0,
+        "fin_s": 121.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 121.0,
+        "fin_s": 122.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 122.0,
+        "fin_s": 123.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 123.0,
+        "fin_s": 124.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 124.0,
+        "fin_s": 125.0,
+        "estado": "lecturas_insuficientes",
+        "resultado": "Abstención por calidad"
+      },
+      {
+        "inicio_s": 125.0,
+        "fin_s": 126.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 126.0,
+        "fin_s": 127.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 127.0,
+        "fin_s": 128.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 128.0,
+        "fin_s": 129.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 129.0,
+        "fin_s": 130.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 130.0,
+        "fin_s": 131.0,
+        "estado": "normal",
+        "resultado": "TN"
+      },
+      {
+        "inicio_s": 131.0,
+        "fin_s": 132.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 132.0,
+        "fin_s": 133.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      },
+      {
+        "inicio_s": 133.0,
+        "fin_s": 134.0,
+        "estado": "normal",
+        "resultado": "Sin etiqueta comparable"
+      }
+    ]
+  }
+}
