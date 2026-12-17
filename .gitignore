@@ -1,0 +1,27 @@
+# Archivos locales con datos de la red
+**/src/wifi_config.h
+.env
+.env.*
+!.env.example
+
+# Entornos, compilaciones y cachés
+**/.pio/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.elf
+**/*.bin
+**/.vscode/
+
+# Copias de trabajo de las mediciones; los originales sí se publican
+/Codigo/Registros_Protoboard/
+
+# Respaldos y preferencias locales, sin borrar archivos del computador
+/Codigo/Respaldo_*/
+**/Project Backups/
+*.workspace
+*.bak
+~$*
+.DS_Store
+Thumbs.db
